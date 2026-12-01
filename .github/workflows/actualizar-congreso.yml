@@ -79,7 +79,7 @@ jobs:
       # El token del archivo solo llega a los pasos que leen de él, nunca al agente.
       - name: Padrón
         env:
-          CONGRESO_ARCHIVO: &archivo https://congreso-archivo.danielcardeenas.workers.dev
+          CONGRESO_ARCHIVO: &archivo https://congreso-archivo.constitucion.app
           CONGRESO_ARCHIVO_TOKEN: ${{ secrets.CONGRESO_ARCHIVO_TOKEN }}
         run: |
           python -m congreso padron --out ../repos/congreso-mexicano --legislatura "$LEG" --camara diputados

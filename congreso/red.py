@@ -37,7 +37,7 @@ def bloqueado(contenido: bytes) -> bool:
 # Sitios que rechazan conexiones de fuera de México: se piden por el Worker
 # egress-mx de constitucion-extractor, que corre allá.
 VIA_MX = {"sitl.diputados.gob.mx", "gaceta.diputados.gob.mx", "www.senado.gob.mx", "senado.gob.mx"}
-EGRESS_MX = "https://egress-mx.danielcardeenas.workers.dev/"
+EGRESS_MX = "https://egress-mx.constitucion.app/"
 
 
 class Bloqueado(RuntimeError):

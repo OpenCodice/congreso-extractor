@@ -37,6 +37,6 @@ jobs:
           restore-keys: descargas-
       - name: Sembrar
         env:
-          CONGRESO_ARCHIVO: https://congreso-archivo.danielcardeenas.workers.dev
+          CONGRESO_ARCHIVO: https://congreso-archivo.constitucion.app
           CONGRESO_SIEMBRA: ${{ secrets.CONGRESO_SIEMBRA }}
         run: du -sh .cache && python -m congreso archivo sembrar --cache .cache

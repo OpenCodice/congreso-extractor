@@ -68,7 +68,7 @@ jobs:
           i=0
           for url in $URLS; do
             i=$((i+1))
-            destino=$(python3 -c "import sys,urllib.parse as u; print('https://egress-mx.danielcardeenas.workers.dev/?url=' + u.quote(sys.argv[1], safe=''))" "$url")
+            destino=$(python3 -c "import sys,urllib.parse as u; print('https://egress-mx.constitucion.app/?url=' + u.quote(sys.argv[1], safe=''))" "$url")
             envio=()
             if [ -n "$DATOS" ]; then envio=(--data "$DATOS"); fi
             codigo=$(curl -sS --max-time 120 -H "Authorization: Bearer $EGRESS_MX_TOKEN" "${envio[@]}" -o "sondeo/$i.html" -w '%{http_code}' "$destino" || echo error)
