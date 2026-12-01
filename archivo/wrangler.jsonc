@@ -2,7 +2,7 @@
   "name": "congreso-archivo",
   "main": "worker.js",
   "compatibility_date": "2026-11-01",
-  "workers_dev": true,
+  "workers_dev": false,
   "routes": [{ "pattern": "congreso-archivo.constitucion.app", "custom_domain": true }],
   "preview_urls": false,
   // Cada minuto baja lo pendiente de cada sitio (ver worker.js).
