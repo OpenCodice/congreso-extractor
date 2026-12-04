@@ -129,3 +129,16 @@ def test_busqueda_que_no_cabe_en_una_pagina_se_pide_por_anio_legislativo(monkeyp
     por_tramo["01/09/2023"] = ([{"clave": "4"}], 1)
     with pytest.raises(RuntimeError, match="sus años suman 4"):
         votaciones.dictamenes_votados(65)
+
+
+def test_dictamen_sin_seguimiento_espera_sin_tumbar_la_corrida_ni_retirar_nada(tmp_path, monkeypatch):
+    """El buscador llega a listar un dictamen sin el enlace a su seguimiento:
+    el resto se escribe, el dictamen se avisa y su expediente, que deja de
+    aparecer por su número, no cuenta como retirado."""
+    filas = []
+    _sil_simulado(monkeypatch, filas)
+    _corrida(tmp_path, filas, {"1000": ["10000"], "1001": ["10010"]})
+    r = _corrida(tmp_path, filas, {"1000": ["10000"], None: ["10010"]})
+    assert r["errores"] == ["dictamen 10010: el buscador no da su seguimiento"]
+    assert r["expedientes"] == 1 and r["retirados_de_la_fuente"] == 0
+    assert "retirada_de_la_fuente" not in datos.leer(tmp_path, "expedientes/sil-1001.json")

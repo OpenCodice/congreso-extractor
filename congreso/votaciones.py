@@ -307,11 +307,16 @@ def construir(raiz: Path, legislatura: int, solo: set[str] | None = None) -> dic
     for ruta in sorted((raiz / "votaciones" / leg).glob("*/sil-*.json")):
         votaciones_de.setdefault(datos.leer(raiz, ruta.relative_to(raiz).as_posix())["expediente_id"], []).append(ruta)
 
+    # El buscador a veces lista un dictamen sin el enlace a su seguimiento: no
+    # se sabe de qué expediente es, así que espera a que la fila venga completa.
+    sin_seguimiento = [f for f in filas if not f["seguimiento"]]
     por_seguimiento: dict[str, list[dict]] = {}
     for f in filas:
-        por_seguimiento.setdefault(f["seguimiento"], []).append(f)
+        if f["seguimiento"]:
+            por_seguimiento.setdefault(f["seguimiento"], []).append(f)
 
     errores, escritos, pendientes = [], 0, 0
+    errores += [f"dictamen {f['clave']}: el buscador no da su seguimiento" for f in sin_seguimiento]
     for seg, dictamenes in sorted(por_seguimiento.items()):
         principal = next((f for f in dictamenes if f["publicado_dof"]), dictamenes[0])
         red.anticipar(sil.url_seguimiento(seg, principal["clave"]))
@@ -349,7 +354,9 @@ def construir(raiz: Path, legislatura: int, solo: set[str] | None = None) -> dic
             escritos += 1
         datos.escribir(raiz, f"expedientes/sil-{seg}.json", exp)
     retiradas = 0
-    if not solo:
+    # Con una fila sin seguimiento no se puede saber qué expediente falta de
+    # verdad: nada se marca como retirado.
+    if not solo and not sin_seguimiento:
         # El buscador lista todos los expedientes votados: el que ya no aparece
         # fue retirado de la fuente.
         ausentes = []
@@ -366,6 +373,6 @@ def construir(raiz: Path, legislatura: int, solo: set[str] | None = None) -> dic
                 retiradas += datos.marcar_retirada(raiz, f"expedientes/{e['id']}.json")
                 for ruta in rutas:
                     datos.marcar_retirada(raiz, ruta.relative_to(raiz).as_posix())
-    return {"retirados_de_la_fuente": retiradas, "expedientes": len(por_seguimiento) - len(errores) - pendientes,
+    return {"retirados_de_la_fuente": retiradas, "expedientes": len(por_seguimiento) - (len(errores) - len(sin_seguimiento)) - pendientes,
             "pendientes_de_descarga": pendientes, "votaciones": escritos,
             "omitidos": len(errores), "errores": errores, "busqueda": busqueda}
