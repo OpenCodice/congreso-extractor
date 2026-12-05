@@ -1,0 +1,612 @@
+{
+  "clave": "3947",
+  "datos": [
+    {
+      "grupo": "MORENA",
+      "nombre": "Álvarez Lima, José Antonio Cruz",
+      "numero": 1,
+      "opcion": "yes",
+      "senado_id": "1203"
+    },
+    {
+      "grupo": "PRI",
+      "nombre": "Anaya Mota, Claudia Edith",
+      "numero": 2,
+      "opcion": "yes",
+      "senado_id": "1225"
+    },
+    {
+      "grupo": "PRI",
+      "nombre": "Añorve Baños, Manuel",
+      "numero": 3,
+      "opcion": "yes",
+      "senado_id": "1111"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Arias Solís, Cristóbal",
+      "numero": 4,
+      "opcion": "yes",
+      "senado_id": "1131"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Armenta Mier, Alejandro",
+      "numero": 5,
+      "opcion": "yes",
+      "senado_id": "1155"
+    },
+    {
+      "grupo": "PES",
+      "nombre": "Ávila Vázquez, Katya Elizabeth",
+      "numero": 6,
+      "opcion": "yes",
+      "senado_id": "1285"
+    },
+    {
+      "grupo": "PRI",
+      "nombre": "Ávila Villegas, Eruviel",
+      "numero": 7,
+      "opcion": "yes",
+      "senado_id": "1260"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Balderas Espinoza, Claudia Esther",
+      "numero": 8,
+      "opcion": "yes",
+      "senado_id": "1292"
+    },
+    {
+      "grupo": "PT",
+      "nombre": "Bañuelos , Geovanna",
+      "numero": 9,
+      "opcion": "yes",
+      "senado_id": "1265"
+    },
+    {
+      "grupo": "PVEM",
+      "nombre": "Benavides Cobos, Gabriela",
+      "numero": 10,
+      "opcion": "yes",
+      "senado_id": "1093"
+    },
+    {
+      "grupo": "PVEM",
+      "nombre": "Bolaños-Cacho Cué, Raúl",
+      "numero": 11,
+      "opcion": "yes",
+      "senado_id": "1153"
+    },
+    {
+      "grupo": "PAN",
+      "nombre": "Botello Montes, José Alfredo",
+      "numero": 12,
+      "opcion": "yes",
+      "senado_id": "1160"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Camino Farjat, Verónica Noemí",
+      "numero": 13,
+      "opcion": "yes",
+      "senado_id": "1215"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Caraveo Camarena, Bertha Alicia",
+      "numero": 14,
+      "opcion": "yes",
+      "senado_id": "1071"
+    },
+    {
+      "grupo": "MC",
+      "nombre": "Castañeda Hoeflich, Clemente",
+      "numero": 15,
+      "opcion": "yes",
+      "senado_id": "1119"
+    },
+    {
+      "grupo": "MC",
+      "nombre": "Castañón , Noé",
+      "numero": 16,
+      "opcion": "yes",
+      "senado_id": "1069"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Castro Castro, Imelda",
+      "numero": 17,
+      "opcion": "yes",
+      "senado_id": "1179"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Cervantes Rojas, Elí César Eduardo",
+      "numero": 18,
+      "opcion": "yes",
+      "senado_id": "1176"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Covarrubias Cervantes, Ma. Guadalupe",
+      "numero": 19,
+      "opcion": "yes",
+      "senado_id": "1197"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Cravioto Romero, César Arnulfo",
+      "numero": 20,
+      "opcion": "yes",
+      "senado_id": "1076"
+    },
+    {
+      "grupo": "SG",
+      "nombre": "De la Sierra Arámburo, Nancy",
+      "numero": 21,
+      "opcion": "yes",
+      "senado_id": "1157"
+    },
+    {
+      "grupo": "MC",
+      "nombre": "Delgado , Dante",
+      "numero": 22,
+      "opcion": "yes",
+      "senado_id": "1272"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Elenes Angulo, Raúl de Jesús",
+      "numero": 23,
+      "opcion": "yes",
+      "senado_id": "1180"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Espino de la Peña, Rafael",
+      "numero": 24,
+      "opcion": "yes",
+      "senado_id": "1072"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Fernández Balboa, Mónica",
+      "numero": 25,
+      "opcion": "yes",
+      "senado_id": "1191"
+    },
+    {
+      "grupo": "PAN",
+      "nombre": "Fuentes Solís, Víctor Oswaldo",
+      "numero": 26,
+      "opcion": "yes",
+      "senado_id": "1147"
+    },
+    {
+      "grupo": "PVEM",
+      "nombre": "Gaitán Díaz, María Graciela",
+      "numero": 27,
+      "opcion": "yes",
+      "senado_id": "1174"
+    },
+    {
+      "grupo": "PAN",
+      "nombre": "Gama Basarte, Marco Antonio",
+      "numero": 28,
+      "opcion": "yes",
+      "senado_id": "1173"
+    },
+    {
+      "grupo": "PRD",
+      "nombre": "García Conejo, Antonio",
+      "numero": 29,
+      "opcion": "yes",
+      "senado_id": "1135"
+    },
+    {
+      "grupo": "PRI",
+      "nombre": "García Yáñez, Ángel",
+      "numero": 30,
+      "opcion": "yes",
+      "senado_id": "1039"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Guadiana Tijerina, Santana Armando",
+      "numero": 31,
+      "opcion": "yes",
+      "senado_id": "1085"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Gutiérrez Castorena, Daniel",
+      "numero": 32,
+      "opcion": "yes",
+      "senado_id": "1046"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Harp Iturribarría, Susana",
+      "numero": 33,
+      "opcion": "yes",
+      "senado_id": "1149"
+    },
+    {
+      "grupo": "PAN",
+      "nombre": "Hernández Ramos, Minerva",
+      "numero": 34,
+      "opcion": "yes",
+      "senado_id": "1207"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Herrera Ruiz, Gilberto",
+      "numero": 35,
+      "opcion": "yes",
+      "senado_id": "1165"
+    },
+    {
+      "grupo": "PVEM",
+      "nombre": "Lagunes Soto Ruíz, Alejandra",
+      "numero": 36,
+      "opcion": "yes",
+      "senado_id": "1267"
+    },
+    {
+      "grupo": "SG",
+      "nombre": "León Gastélum, Alejandra del Carmen",
+      "numero": 37,
+      "opcion": "yes",
+      "senado_id": "1050"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Luévano Cantú, María Soledad",
+      "numero": 38,
+      "opcion": "yes",
+      "senado_id": "1221"
+    },
+    {
+      "grupo": "SG",
+      "nombre": "Madero Muñoz, Gustavo Enrique",
+      "numero": 39,
+      "opcion": "yes",
+      "senado_id": "1075"
+    },
+    {
+      "grupo": "PRD",
+      "nombre": "Mancera Espinosa, Miguel Ángel",
+      "numero": 40,
+      "opcion": "yes",
+      "senado_id": "1240"
+    },
+    {
+      "grupo": "PAN",
+      "nombre": "Márquez Alvarado, Martha Cecilia",
+      "numero": 41,
+      "opcion": "yes",
+      "senado_id": "1042"
+    },
+    {
+      "grupo": "PAN",
+      "nombre": "Martín del Campo Martín del Campo, Juan Antonio",
+      "numero": 42,
+      "opcion": "yes",
+      "senado_id": "1044"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Martínez Cázares, Germán",
+      "numero": 43,
+      "opcion": "yes",
+      "senado_id": "1284"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Martínez Miranda, Higinio",
+      "numero": 44,
+      "opcion": "yes",
+      "senado_id": "1127"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Menchaca Salazar, Julio Ramón",
+      "numero": 45,
+      "opcion": "yes",
+      "senado_id": "1115"
+    },
+    {
+      "grupo": "MC",
+      "nombre": "Mercado , Patricia",
+      "numero": 46,
+      "opcion": "yes",
+      "senado_id": "1271"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Meza , Lucy",
+      "numero": 47,
+      "opcion": "yes",
+      "senado_id": "1035"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Micher Camarena, Martha Lucía",
+      "numero": 48,
+      "opcion": "yes",
+      "senado_id": "1105"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Monreal Ávila, Ricardo",
+      "numero": 49,
+      "opcion": "yes",
+      "senado_id": "1236"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Moo Cahuich, Arturo del Carmen",
+      "numero": 50,
+      "opcion": "yes",
+      "senado_id": "1059"
+    },
+    {
+      "grupo": "PES",
+      "nombre": "Mora Arellano, Elvia Marcela",
+      "numero": 51,
+      "opcion": "yes",
+      "senado_id": "1282"
+    },
+    {
+      "grupo": "PAN",
+      "nombre": "Moya Clemente, Roberto Juan",
+      "numero": 52,
+      "opcion": "yes",
+      "senado_id": "1247"
+    },
+    {
+      "grupo": "PAN",
+      "nombre": "Núñez Sánchez, Gloria Elizabeth",
+      "numero": 53,
+      "opcion": "yes",
+      "senado_id": "1141"
+    },
+    {
+      "grupo": "MC",
+      "nombre": "Ortíz Salinas, Luis David",
+      "numero": 54,
+      "opcion": "yes",
+      "senado_id": "1142"
+    },
+    {
+      "grupo": "PT",
+      "nombre": "Padilla Peña, Joel",
+      "numero": 55,
+      "opcion": "yes",
+      "senado_id": "1089"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Peña Villa, José Alejandro",
+      "numero": 56,
+      "opcion": "yes",
+      "senado_id": "1289"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Peralta Suárez, Ovidio Salvador",
+      "numero": 57,
+      "opcion": "yes",
+      "senado_id": "1192"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Pérez Astorga, Ernesto",
+      "numero": 58,
+      "opcion": "yes",
+      "senado_id": "1208"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Pérez Flores, Checo",
+      "numero": 59,
+      "opcion": "yes",
+      "senado_id": "1038"
+    },
+    {
+      "grupo": "PT",
+      "nombre": "Pinedo Alonso, Cora Cecilia",
+      "numero": 60,
+      "opcion": "yes",
+      "senado_id": "1139"
+    },
+    {
+      "grupo": "PRI",
+      "nombre": "Ramírez Marín, Jorge Carlos",
+      "numero": 61,
+      "opcion": "yes",
+      "senado_id": "1217"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Ramírez Aguilar, Oscar Eduardo",
+      "numero": 62,
+      "opcion": "yes",
+      "senado_id": "1068"
+    },
+    {
+      "grupo": "PAN",
+      "nombre": "Reynoso Sánchez, Alejandra Noemí",
+      "numero": 63,
+      "opcion": "yes",
+      "senado_id": "1103"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Rivera Rivera, Ana Lilia",
+      "numero": 64,
+      "opcion": "yes",
+      "senado_id": "1205"
+    },
+    {
+      "grupo": "PAN",
+      "nombre": "Rojas Loreto, Estrella",
+      "numero": 65,
+      "opcion": "yes",
+      "senado_id": "1162"
+    },
+    {
+      "grupo": "PES",
+      "nombre": "Romo Molina, Eunice Renata",
+      "numero": 66,
+      "opcion": "yes",
+      "senado_id": "1288"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Salgado Macedonio, J. Félix",
+      "numero": 67,
+      "opcion": "yes",
+      "senado_id": "1109"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Salgado García, Nestora",
+      "numero": 68,
+      "opcion": "yes",
+      "senado_id": "1107"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Sánchez García, Cecilia Margarita",
+      "numero": 69,
+      "opcion": "yes",
+      "senado_id": "1062"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Sánchez Arredondo, Nancy Guadalupe",
+      "numero": 70,
+      "opcion": "yes",
+      "senado_id": "1253"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Sánchez Hernández, Gloria",
+      "numero": 71,
+      "opcion": "yes",
+      "senado_id": "1210"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Sánchez Sugía, María Celeste",
+      "numero": 72,
+      "opcion": "yes",
+      "senado_id": "1078"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Sánchez Cordero Dávila, Olga María del Carmen",
+      "numero": 73,
+      "opcion": "yes",
+      "senado_id": "1276"
+    },
+    {
+      "grupo": "PAN",
+      "nombre": "Téllez , Lilly",
+      "numero": 74,
+      "opcion": "yes",
+      "senado_id": "1187"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Valdez Martínez, Lilia Margarita",
+      "numero": 75,
+      "opcion": "yes",
+      "senado_id": "1097"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Valencia de la Mora, Gricelda",
+      "numero": 76,
+      "opcion": "yes",
+      "senado_id": "1091"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Vasconcelos , Héctor",
+      "numero": 77,
+      "opcion": "yes",
+      "senado_id": "1274"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Vázquez Alatorre, Antares Guadalupe",
+      "numero": 78,
+      "opcion": "yes",
+      "senado_id": "1273"
+    },
+    {
+      "grupo": "PAN",
+      "nombre": "Vázquez Mota, Josefina",
+      "numero": 79,
+      "opcion": "yes",
+      "senado_id": "1238"
+    },
+    {
+      "grupo": "PVEM",
+      "nombre": "Velasco Coello, Manuel",
+      "numero": 80,
+      "opcion": "yes",
+      "senado_id": "1269"
+    },
+    {
+      "grupo": "PAN",
+      "nombre": "Villarreal Zavala, Audelia Esthela",
+      "numero": 81,
+      "opcion": "yes",
+      "senado_id": "1057"
+    },
+    {
+      "grupo": "MORENA",
+      "nombre": "Villarreal Anaya, Américo",
+      "numero": 82,
+      "opcion": "yes",
+      "senado_id": "1199"
+    },
+    {
+      "grupo": "PVEM",
+      "nombre": "Zamora Guzmán, Rogelio Israel",
+      "numero": 83,
+      "opcion": "yes",
+      "senado_id": "1263"
+    },
+    {
+      "grupo": "PRI",
+      "nombre": "Zamora Gastélum, Mario",
+      "numero": 84,
+      "opcion": "yes",
+      "senado_id": "1183"
+    },
+    {
+      "grupo": "PAN",
+      "nombre": "Zepeda Vidales, Damián",
+      "numero": 85,
+      "opcion": "yes",
+      "senado_id": "1244"
+    }
+  ],
+  "datos_formulario": null,
+  "error_del_parser": "ValueError: voto desconocido: ''",
+  "fecha": "2026-12-05T00:07:07+00:00",
+  "fuente": "senado",
+  "sha256": "dc1d749efeb82bd23f2089914ab174d4c01e87565c9109253a9a5ec733ce0c28",
+  "tipo": "tabla",
+  "url": "https://www.senado.gob.mx/66/app/votaciones/functions/viewTableVot.php?action=ajax&cell=1&order=DESC&votacion=3947&q=",
+  "verificacion": [
+    "cada nombre y cada cifra están en la página",
+    "las listas suman los totales que declara la fuente",
+    "las etiquetas de grupo y sentido son las del catálogo"
+  ]
+}
