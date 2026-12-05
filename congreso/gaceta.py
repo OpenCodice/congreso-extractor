@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import html
 import re
+from datetime import date
 
 from .texto import sin_acentos
 
@@ -61,6 +62,22 @@ def fecha(texto: str) -> str | None:
     return f"{m[3]}-{_MESES[m[2]]:02d}-{int(m[1]):02d}"
 
 
+_DIAS = ("lunes", "martes", "miercoles", "jueves", "viernes", "sabado", "domingo")
+
+
+def fecha_con_dia(texto: str) -> str | None:
+    """La fecha, solo si el texto nombra el día de la semana que le toca: una
+    fecha así no tiene el año mal tecleado."""
+    f = fecha(texto)
+    if not f:
+        return None
+    try:
+        dia = _DIAS[date.fromisoformat(f).weekday()]
+    except ValueError:
+        return None
+    return f if re.search(rf"\b{dia}\b", sin_acentos(texto).lower()) else None
+
+
 def grupo(etiqueta: str) -> str:
     clave = _clave(etiqueta)
     if clave not in GRUPOS:
@@ -79,10 +96,11 @@ def periodo(documento: str) -> list[dict]:
     """Votaciones del periodo: tabla, fecha de sesión, asunto y descripción."""
     salida = []
     piezas = re.split(r'(<font color="#CC0000">[^<]*</font>)', documento, flags=re.I)
-    sesion = None
+    sesion, con_dia = None, False
     for pieza in piezas:
         if pieza.lower().startswith('<font color="#cc0000">'):
             sesion = fecha(_plano(pieza)) or sesion
+            con_dia = fecha_con_dia(_plano(pieza)) == sesion
             continue
         for li in re.findall(r"<li>(.*?)</li>", pieza, re.S | re.I):
             lineas = re.split(r"<br\s*/?>", li, flags=re.I)
@@ -92,6 +110,7 @@ def periodo(documento: str) -> list[dict]:
                 if m:
                     descripcion = _plano(linea[:m.start()].rsplit("<a", 1)[0])
                     salida.append({"tabla": m[2], "url": BASE + m[1], "fecha_sesion": sesion,
+                                   "sesion_con_dia": con_dia,
                                    "asunto": asunto, "descripcion": descripcion})
     return salida
 

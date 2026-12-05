@@ -35,7 +35,7 @@ def evento(leg: str, v: dict, filas: list[dict], idx, fuentes: list[dict]) -> di
         "legislative_period_id": leg,
         "camara": "diputados",
         "start_date": v["fecha"],
-        "fecha_fuente": "fecha de la votación en la Gaceta Parlamentaria",
+        "fecha_fuente": v.get("fecha_fuente") or "fecha de la votación en la Gaceta Parlamentaria",
         "expediente_id": None,
         "asunto": None,
         "motion": {"text": v["descripcion"] or None, "denominacion": v["titulo"]},
@@ -51,6 +51,16 @@ def evento(leg: str, v: dict, filas: list[dict], idx, fuentes: list[dict]) -> di
     }
     validar.declarar_diferencias(e)
     return e
+
+
+def anio_de_la_sesion(de_la_tabla: str | None, x: dict) -> bool:
+    """La Gaceta llega a generar las tablas de todo un periodo con el año
+    anterior. Cuando la tabla y el encabezado de su sesión dan el mismo día y
+    mes con otro año, y el encabezado nombra el día de la semana que le toca a
+    su fecha, vale el año del encabezado."""
+    sesion = x.get("fecha_sesion")
+    return bool(de_la_tabla and sesion and x.get("sesion_con_dia")
+                and de_la_tabla != sesion and de_la_tabla[4:] == sesion[4:])
 
 
 def construir(raiz: Path, legislatura: int, solo: set[str] | None = None) -> dict:
@@ -104,6 +114,10 @@ def construir(raiz: Path, legislatura: int, solo: set[str] | None = None) -> dic
             continue
         v = dict(t, clave=clave, orden=orden, descripcion=x["descripcion"],
                  asunto=x["asunto"], fecha=t["fecha"] or x["fecha_sesion"])
+        if anio_de_la_sesion(t["fecha"], x):
+            v.update(fecha=x["fecha_sesion"], fecha_fuente=(
+                "fecha de la sesión en el índice de la Gaceta Parlamentaria "
+                f"(la tabla de la votación dice {t['fecha']})"))
         leidas.append((v, filas, [rt, rl]))
 
     errores += lecturas.AVISOS

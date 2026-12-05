@@ -97,3 +97,17 @@ def test_tabla_lxv_con_columna_sin_partido():
     assert t["conteos"]["Ind."] == {"yes": 4, "no": 0, "abstain": 0, "not voting": 0, "absent": 0}
     for o in t["conteos"]["Total"]:
         assert sum(c[o] for g, c in t["conteos"].items() if g != "Total") == t["conteos"]["Total"][o]
+
+
+def test_tabla_con_el_anio_anterior_toma_el_de_su_sesion():
+    """Las tablas del segundo periodo del segundo año de la LXV dicen 2022; el
+    encabezado de la sesión, con su día de la semana, dice 2023."""
+    from congreso import votaciones_gaceta
+    x = next(v for v in gaceta.periodo(leer("vot65_a2segundo.html")) if v["tabla"] == "tabla2or2-5")
+    t = gaceta.tabla(leer("tabla2or2-5.html"))
+    assert (t["fecha"], x["fecha_sesion"], x["sesion_con_dia"]) == ("2022-02-09", "2023-02-09", True)
+    assert votaciones_gaceta.anio_de_la_sesion(t["fecha"], x)
+    # Otro día, o un encabezado cuyo día de la semana no cuadra, no cambian nada.
+    assert not votaciones_gaceta.anio_de_la_sesion("2022-02-10", x)
+    assert not votaciones_gaceta.anio_de_la_sesion(t["fecha"], dict(x, sesion_con_dia=False))
+    assert gaceta.fecha_con_dia("Miércoles 9 de febrero de 2023") is None
