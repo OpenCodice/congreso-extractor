@@ -1,0 +1,76 @@
+{
+  "fecha": "2026-12-05T00:17:49+00:00",
+  "resoluciones": [
+    {
+      "candidatos": [
+        "sil-4654728"
+      ],
+      "decreto": "dof-5763164",
+      "estado": "sin_expediente",
+      "fuente_dof": {
+        "consultado": "2026-12-05T00:17:19Z",
+        "sha256": "c5196a969b7b9f6513678eedfed6d2b7ae91d3e278e157b9a8631262a30db408",
+        "url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5763164"
+      },
+      "huella": "ae6df47845bcf127",
+      "motivo": "el agente no encontró el expediente entre los candidatos",
+      "propuesta": {
+        "citas": [],
+        "expediente": null,
+        "nota": "Único candidato (sil-4654728) es una minuta de lenguaje ciudadano (art. 18 párr. 6 y 3 fr. XII LFCE), pendiente en la revisora; no corresponde al decreto amplio de LFCE y LFEP."
+      }
+    },
+    {
+      "candidatos": [
+        "sil-4289824",
+        "sil-4289849",
+        "sil-4341524",
+        "sil-4424106",
+        "sil-4599832",
+        "sil-4710599"
+      ],
+      "decreto": "dof-5775799",
+      "estado": "sin_expediente",
+      "fuente_dof": {
+        "consultado": "2026-12-05T00:17:24Z",
+        "sha256": "1e89b9a3ee446869a15372931e0507824a5bed994afc33503a69aa0693e2c3fa",
+        "url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5775799"
+      },
+      "huella": "9ee7ecb23c8bec90",
+      "motivo": "el agente no encontró el expediente entre los candidatos",
+      "propuesta": {
+        "citas": [],
+        "expediente": null,
+        "nota": "Ningún candidato describe una Ley General de Aguas; son minutas parciales de la Ley de Aguas Nacionales, pendientes en comisión de la revisora."
+      }
+    },
+    {
+      "candidatos": [
+        "sil-4521526",
+        "sil-4640721",
+        "sil-4650764",
+        "sil-4650778",
+        "sil-4724007",
+        "sil-4724010",
+        "sil-4987180",
+        "sil-5028052",
+        "sil-5154789",
+        "sil-5218069"
+      ],
+      "decreto": "dof-5775999",
+      "estado": "sin_expediente",
+      "fuente_dof": {
+        "consultado": "2026-11-17T11:24:57Z",
+        "sha256": "d663bf49121bc13b6a164652721111b734150491ff5d29d582fef94a17290177",
+        "url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5775999"
+      },
+      "huella": "e03afd960ab99523",
+      "motivo": "el agente no encontró el expediente entre los candidatos",
+      "propuesta": {
+        "citas": [],
+        "expediente": null,
+        "nota": "Ningún candidato trata del art. 76 Bis ni de cancelación de suscripciones/membresías; todos pendientes en la revisora."
+      }
+    }
+  ]
+}
