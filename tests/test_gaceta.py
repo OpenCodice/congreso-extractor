@@ -87,3 +87,13 @@ def test_lista_con_presentes_que_no_votaron():
     c = Counter((f["grupo"], f["opcion"]) for f in filas)
     assert c[("Morena", "yes")] == 233 and c[("Ind.", "yes")] == 1
     assert {f["opcion"] for f in filas} <= {"yes", "no", "abstain", "not voting", "absent"}
+
+
+def test_tabla_lxv_con_columna_sin_partido():
+    t = gaceta.tabla(leer("tabla3or2-113.html"))
+    assert t["evento"] == "113" and t["fecha"] == "2024-04-04"
+    assert list(t["conteos"]) == ["Total", "Morena", "PAN", "PRI", "PVEM", "PT", "MC", "PRD", "Ind."]
+    assert t["conteos"]["Total"] == {"yes": 406, "no": 0, "abstain": 1, "not voting": 0, "absent": 74}
+    assert t["conteos"]["Ind."] == {"yes": 4, "no": 0, "abstain": 0, "not voting": 0, "absent": 0}
+    for o in t["conteos"]["Total"]:
+        assert sum(c[o] for g, c in t["conteos"].items() if g != "Total") == t["conteos"]["Total"][o]

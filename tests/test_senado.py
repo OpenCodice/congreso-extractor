@@ -136,3 +136,15 @@ def test_votacion_periodo_extraordinario_en_minusculas():
 def test_las_legislaturas_anteriores_se_piden_al_sitio_vigente():
     assert senado.url_listado("LXV") == "https://www.senado.gob.mx/66/votaciones/por_legislatura/LXV/"
     assert senado.url_votacion("4690") == "https://www.senado.gob.mx/66/votacion/4690"
+
+
+def test_tabla_con_senador_sin_voto_registrado():
+    # La fila 86 (Sen. González Yáñez, Alejandro) trae vacía la celda del
+    # sentido: no se le atribuye voto, y la tabla da los 85 en pro de la votación.
+    filas = senado.tabla(leer("tabla_3947.html"))
+    assert len(filas) == 85
+    assert Counter(f["opcion"] for f in filas) == {"yes": 85}
+    assert [f["numero"] for f in filas] == list(range(1, 86))
+    assert filas[0] == {"numero": 1, "senado_id": "1203", "nombre": "Álvarez Lima, José Antonio Cruz",
+                        "grupo": "MORENA", "opcion": "yes"}
+    assert not any(f["senado_id"] == "1095" for f in filas)

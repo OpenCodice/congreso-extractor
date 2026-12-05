@@ -103,11 +103,16 @@ _FILA = re.compile(
 
 def tabla(documento: str) -> list[dict]:
     """Una fila por senador: clave del sitio, nombre ('Apellidos, Nombres'), grupo y voto."""
-    filas = []
+    filas, numeros = [], []
     for m in _FILA.finditer(documento):
         nombre = " ".join(html.unescape(m[3]).split())
         if not nombre.startswith("Sen. "):
             raise ValueError(f"fila sin 'Sen.': {nombre!r}")
+        numeros.append(int(m[1]))
+        if m[5] == "":
+            # Celda del sentido vacía: el senador figura en la lista sin voto
+            # registrado (la votación no lo cuenta); no se le atribuye ninguno.
+            continue
         voto = sin_acentos(" ".join(html.unescape(m[5]).split())).upper()
         if voto not in {sin_acentos(k) for k in OPCIONES}:
             raise ValueError(f"voto desconocido: {voto!r}")
@@ -118,7 +123,7 @@ def tabla(documento: str) -> list[dict]:
             "grupo": " ".join(html.unescape(m[4]).split()),
             "opcion": OPCIONES["ABSTENCION" if voto.startswith("ABSTENCION") else voto],
         })
-    if [f["numero"] for f in filas] != list(range(1, len(filas) + 1)):
+    if numeros != list(range(1, len(numeros) + 1)):
         raise ValueError("la tabla del Senado no se leyó completa")
     return filas
 

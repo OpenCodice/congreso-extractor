@@ -39,7 +39,7 @@ GRUPOS = {"mrn": "Morena", "morena": "Morena", "pan": "PAN", "partido accion nac
           "pvem": "PVEM", "partido verde ecologista de mexico": "PVEM",
           "pt": "PT", "partido del trabajo": "PT", "mc": "MC", "movimiento ciudadano": "MC",
           "prd": "PRD", "partido de la revolucion democratica": "PRD",
-          "ind": "Ind.", "independientes": "Ind.", "sin partido": "Ind."}
+          "ind": "Ind.", "independientes": "Ind.", "sin partido": "Ind.", "sp": "Ind."}
 
 
 def decodificar(contenido: bytes) -> str:
