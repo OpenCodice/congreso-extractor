@@ -137,7 +137,8 @@ la API de GitHub no los devuelve, y de ahí los leen `reparar-parsers.yml`,
 supervisor. `origen` dice quién la lanzó (`supervisor`; vacío: a mano).
 Una legislatura pasada se carga con el mismo workflow (`legislatura=65`): el
 supervisor lo lanza cada hora, a la media, en modo «solo pedir», y cada
-corrida pide las páginas que la anterior descubrió. Sus pedidas llevan
+corrida pide las páginas que la anterior descubrió; y cada domingo (06:00
+UTC) con `publicar=si`, que publica lo que el archivo ya tiene. Sus pedidas llevan
 `CONGRESO_PRIORIDAD=-2` (se suma a la prioridad de cada una), así que el
 archivo baja primero lo de la legislatura en curso. Los periodos de cada
 legislatura están en `asuntos.LEGISLATURAS`.
