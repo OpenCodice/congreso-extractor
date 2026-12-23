@@ -1,0 +1,51 @@
+{
+  "fecha": "2026-12-23T18:14:18+00:00",
+  "resoluciones": [
+    {
+      "candidatos": [
+        "sil-3978377",
+        "sil-4322297",
+        "sil-4331633",
+        "sil-4355091",
+        "sil-4388417",
+        "sil-4388424",
+        "sil-4388549",
+        "sil-4388552",
+        "sil-4421204",
+        "sil-4458215",
+        "sil-4541864",
+        "sil-4549497",
+        "sil-4563115",
+        "sil-4563120",
+        "sil-4598987",
+        "sil-4631230",
+        "sil-4675062",
+        "sil-4698397",
+        "sil-4702206",
+        "sil-4705852",
+        "sil-4710599",
+        "sil-4743161",
+        "sil-4983308",
+        "sil-4986119",
+        "sil-5017043",
+        "sil-5028043",
+        "sil-5090378",
+        "sil-5231937"
+      ],
+      "decreto": "dof-5774377",
+      "estado": "sin_expediente",
+      "fuente_dof": {
+        "consultado": "2026-12-23T18:13:53Z",
+        "sha256": "e38a67a8627a519c9aff9c20b6624be7b194e277c464c660ef6737007f909de5",
+        "url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5774377"
+      },
+      "huella": "7dda1818caa474ce",
+      "motivo": "el agente no encontró el expediente entre los candidatos",
+      "propuesta": {
+        "citas": [],
+        "expediente": null,
+        "nota": "El decreto expide la Ley General en materia de Extorsión (aprobada el 25/11/2025). Ninguno de los 28 candidatos menciona extorsión ni extinción de dominio; son iniciativas sueltas del CPF/CNPP, pendientes en comisión. El único aprobado (sil-5231937) es del 10/12/2026, posterior al decreto y de otra materia."
+      }
+    }
+  ]
+}
